@@ -67,6 +67,8 @@ With Christlieb, Huang, Krupansky, and Zhou, I am developing hyperbolic machine-
 
 Encouraging separation of characteristic speeds during training improves robustness in the tested 1D1V cases. The manuscript, *Hyperbolic Machine Learning Moment Closures for the Vlasov–Poisson–BGK Equations*, is submitted to *Journal of Scientific Computing*.
 
+<p class="resource-links"><a class="resource-link" href="https://arxiv.org/abs/2611.34990">arXiv manuscript</a></p>
+
 Using low-rank and particle solvers to generate training and validation data, and extending constrained learned models to higher dimensions, are future directions.
 
 <h2 id="finite-elements">Compatible Finite Elements and Spline Methods</h2>
